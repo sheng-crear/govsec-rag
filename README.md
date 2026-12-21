@@ -3,9 +3,13 @@
 > 面向政务数据、网络安全、个人信息保护场景的检索增强问答系统。
 > 重点不是「接了个大模型」，而是**把 RAG 做成一条可量化、可复现、可消融的实验链路**。
 
-![CI](https://github.com/OWNER/govsec-rag/actions/workflows/ci.yml/badge.svg)
+![CI](https://github.com/qixueshuai/govsec-rag/actions/workflows/ci.yml/badge.svg)
 ![Python](https://img.shields.io/badge/python-3.11%2B-blue)
 ![License](https://img.shields.io/badge/license-MIT-green)
+
+```bash
+git clone https://github.com/qixueshuai/govsec-rag.git
+```
 
 ---
 

@@ -13,9 +13,10 @@ venv/
 # 索引可重建，不进仓库
 data/index/*
 
-# 原始语料体积大且可能含敏感信息，仅保留目录
+# 原始语料体积大且可能含敏感信息，仅保留目录与来源登记
 data/raw/*
 !data/raw/.gitkeep
+!data/raw/SOURCES.md
 
 # 系统文件
 .DS_Store
