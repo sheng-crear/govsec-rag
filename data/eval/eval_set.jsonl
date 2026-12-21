@@ -1,0 +1,14 @@
+{"qid": "q001", "question": "政务数据按共享属性分为哪几个等级？", "gold_chunk_ids": ["doc1::c0"], "answerable": true, "type": "single"}
+{"qid": "q002", "question": "A 级数据的共享申请由平台在几个工作日内响应？", "gold_chunk_ids": ["doc1::c1"], "answerable": true, "type": "single"}
+{"qid": "q003", "question": "B 级数据的共享申请审批时限是多少个工作日？", "gold_chunk_ids": ["doc1::c1"], "answerable": true, "type": "single"}
+{"qid": "q004", "question": "共享数据的使用期限最长不超过多久？", "gold_chunk_ids": ["doc1::c1"], "answerable": true, "type": "single"}
+{"qid": "q005", "question": "共享交换平台的数据访问日志需要留存多长时间？", "gold_chunk_ids": ["doc1::c2"], "answerable": true, "type": "single"}
+{"qid": "q006", "question": "网络安全等级保护把系统划分为哪几个等级？", "gold_chunk_ids": ["doc2::c0"], "answerable": true, "type": "single"}
+{"qid": "q007", "question": "系统定级完成后多少天内需要向公安机关备案？", "gold_chunk_ids": ["doc2::c0"], "answerable": true, "type": "single"}
+{"qid": "q008", "question": "第三级以上的系统多久开展一次等级测评？", "gold_chunk_ids": ["doc2::c1"], "answerable": true, "type": "single"}
+{"qid": "q009", "question": "等级测评报告的有效期是多长时间？", "gold_chunk_ids": ["doc2::c1"], "answerable": true, "type": "single"}
+{"qid": "q010", "question": "处理敏感个人信息需要取得个人的哪种同意？", "gold_chunk_ids": ["doc3::c0"], "answerable": true, "type": "single"}
+{"qid": "q011", "question": "个人信息保护影响评估报告至少需要保存几年？", "gold_chunk_ids": ["doc3::c1"], "answerable": true, "type": "single"}
+{"qid": "q012", "question": "政务数据共享日志和第三级系统日志的留存期限分别是多少？", "gold_chunk_ids": ["doc1::c2", "doc2::c1"], "answerable": true, "type": "multi_hop"}
+{"qid": "q013", "question": "该政务云平台 2026 年度的运维预算是多少？", "gold_chunk_ids": [], "answerable": false, "type": "unanswerable"}
+{"qid": "q014", "question": "郑州市 2026 年新增了多少家专精特新企业？", "gold_chunk_ids": [], "answerable": false, "type": "unanswerable"}

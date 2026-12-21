@@ -1,0 +1,6 @@
+# 运行时依赖
+numpy>=1.26
+sentence-transformers>=3.0      # bge 向量 + CrossEncoder 精排（会带 torch）
+faiss-cpu>=1.8                  # 可选：不装则自动用 numpy 暴力检索
+openai>=1.40                    # OpenAI 兼容接口（DeepSeek / 智谱 / 星火）
+gradio>=4.0                     # demo
